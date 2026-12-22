@@ -21,6 +21,10 @@ public class Main {
         System.out.println("Удаление серых котов:");
         cats.removeIf(cat -> cat.getColor() == Cat.Color.GRAY);
         Printer.print(cats);
+
+        System.out.println("Удаление котов с длиной имени 5:");
+        cats.removeIf(cat -> cat.getName().length() == 5);
+        Printer.print(cats);
     }
 
 }
