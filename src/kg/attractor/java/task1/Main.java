@@ -17,6 +17,10 @@ public class Main {
         System.out.println("Сортировка по имени и возрасту:");
         cats.sort(Cat::byNameAndAge);
         Printer.print(cats);
+
+        System.out.println("Удаление серых котов:");
+        cats.removeIf(cat -> cat.getColor() == Cat.Color.GRAY);
+        Printer.print(cats);
     }
 
 }
