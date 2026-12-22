@@ -60,8 +60,19 @@ final class Cat {
 
     /*********/
 
-    // Ваш код может находится здесь
-    // остальную часть этого файла вы менять не можете
+    public static int byBreed(Cat c1, Cat c2) {
+        return c1.breed.compareTo(c2.breed);
+    }
+
+    public static int byNameAndAge(Cat c1, Cat c2) {
+        int result = c1.name.compareTo(c2.name);
+
+        if (result == 0) {
+            return c1.age - c2.age;
+        }
+
+        return result;
+    }
 
     /*********/
 }
