@@ -2,6 +2,6 @@ package kg.attractor.java.task2;
 
 
 @FunctionalInterface
-public class Action {
+public interface Action {
     String perform();
 }
